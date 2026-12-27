@@ -1,0 +1,190 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #d8f3dc, #b7e4c7, #f1faee);
+    color: #183d2b;
+    margin: 0;
+    min-height: 100vh;
+    padding: 25px;
+}
+
+main {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 22px;
+    box-shadow: 0 10px 35px rgba(0, 70, 30, 0.15);
+    text-align: center;
+}
+
+h1 {
+    color: #16803c;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+h2 {
+    color: #16803c;
+}
+
+h3 {
+    color: #216b39;
+}
+
+p {
+    line-height: 1.7;
+}
+
+.subtitle {
+    color: #67816d;
+    margin-bottom: 25px;
+}
+
+.team {
+    background: #eaf7ed;
+    padding: 12px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.about,
+.features {
+    background: #f5fbf6;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 14px;
+    text-align: left;
+}
+
+form {
+    background: #f4fbf5;
+    padding: 25px;
+    border: 2px dashed #78b98a;
+    border-radius: 15px;
+    margin-top: 25px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    background: white;
+    border-radius: 8px;
+    border: 1px solid #b6d9bf;
+}
+
+button {
+    background: linear-gradient(135deg, #16803c, #35a853);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 15px 28px;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+button:hover {
+    background: #11652e;
+}
+
+img {
+    max-width: 100%;
+    max-height: 300px;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+section#result {
+    white-space: pre-wrap;
+    padding: 20px;
+    margin-top: 25px;
+    background: #eaf7ed;
+    border-left: 5px solid #239b56;
+    border-radius: 10px;
+    line-height: 1.8;
+    text-align: left;
+}
+
+footer {
+    margin-top: 25px;
+    color: #67816d;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    main {
+        margin: 10px auto;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
+
+/* Professional AI Result Design */
+
+.result-card {
+    background: #ffffff;
+    border: 2px solid #b7e4c7;
+    border-radius: 18px;
+    padding: 25px;
+    margin-top: 20px;
+    box-shadow: 0 8px 25px rgba(0, 70, 30, 0.10);
+}
+
+.result-card h2 {
+    color: #16803c;
+    text-align: center;
+}
+
+.result-card h3 {
+    color: #216b39;
+    margin-top: 22px;
+}
+
+.result-card p,
+.result-card li {
+    line-height: 1.8;
+}
+
+.result-card ul {
+    padding-left: 25px;
+}
+
+.confidence-bar {
+    width: 100%;
+    height: 14px;
+    background: #e1eee4;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 15px 0 25px;
+}
+
+.confidence-bar div {
+    height: 100%;
+    background: linear-gradient(90deg, #16803c, #65c878);
+    border-radius: 20px;
+}
+
+.expert-note {
+    background: #fff8e1;
+    color: #765b12;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
