@@ -52,7 +52,7 @@ if os.path.exists(model_path) and os.path.exists(labels_path):
     import tensorflow as tf
 
     model = tf.keras.models.load_model(model_path)
-
+    model.predict(np.zeros((1,224,224,3)),verbose=0)
     with open(labels_path, encoding='utf-8') as f:
         labels = f.read().splitlines()
 
