@@ -12,8 +12,9 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 app = Flask(
     __name__,
-    template_folder=os.path.join(BASE_DIR, ""),
-    static_folder=os.path.join(BASE_DIR, "")
+    template_folder=BASE_DIR,
+    static_folder=BASE_DIR,
+    static_url_path="/static"
 )
 
 # Session and upload settings
