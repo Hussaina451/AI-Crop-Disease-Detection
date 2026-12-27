@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Innovix | AI Crop Disease Detection</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+<main>
+    <h1>🌱 AI Crop Disease Detection</h1>
+{% if user_email %}
+    <div class="team">
+        <p>Welcome, {{ user_email }}!</p>
+        <a href="/logout">Logout</a>
+    </div>
+{% else %}
+    <div class="team">
+        <a href="/login">Login</a> |
+        <a href="/signup">Sign Up</a>
+    </div>
+{% endif %}
+    <p class="subtitle">
+        Smart Agriculture | Protecting Crops with Artificial Intelligence
+    </p>
+
+    <div class="team">
+        <h3>👩‍💻 Team Innovix</h3>
+        <p>P. Hussainamma · R. Chandrika</p>
+    </div>
+
+    <section class="about">
+        <h2>About Our Project</h2>
+        <p>
+            This AI-based system detects crop leaf diseases using
+            deep learning. Upload a leaf image to identify the
+            possible disease and receive basic guidance.
+        </p>
+    </section>
+
+    <form id="form">
+        <h2>🔍 Detect Crop Disease</h2>
+
+        <label for="image">Upload a crop leaf photo</label>
+
+        <input id="image" type="file"
+               accept="image/*" required>
+
+        <img id="preview" hidden>
+
+        <button type="submit">Detect Disease</button>
+    </form>
+
+    <section id="result" aria-live="polite"></section>
+
+    <section class="features">
+        <h2>Project Features</h2>
+        <p>🌿 AI-based leaf disease prediction</p>
+        <p>📷 Image upload and preview</p>
+        <p>📊 Prediction confidence percentage</p>
+        <p>💡 Basic disease guidance</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Team Innovix | AI Crop Health Project</p>
+    </footer>
+</main>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
